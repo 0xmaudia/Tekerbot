@@ -919940,3 +919940,323 @@
 12/29/2026 | 7:34:11 PM | WARN | Retrying... (0 attempts left) 
 12/29/2026 | 7:34:14 PM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
 12/29/2026 | 7:34:14 PM | ERROR | Failed to retrieve nonce for wallet: 0x6986Eaa8D1c7e7B406C71587BDef1898C864AeE3 
+12/30/2026 | 1:04:01 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:04:01 AM | INFO | Start process for wallet 0xd082fd42Ba031EE93E5bbE44dB6737B91f7A7dD4 
+12/30/2026 | 1:04:01 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:01 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:04:04 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:04 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:04:07 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:07 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:04:10 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:10 AM | ERROR | Failed to retrieve nonce for wallet: 0xd082fd42Ba031EE93E5bbE44dB6737B91f7A7dD4 
+12/30/2026 | 1:04:10 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:04:10 AM | INFO | Start process for wallet 0x394898332f3cA250EF32AbbCEf528BCbA4998004 
+12/30/2026 | 1:04:10 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:10 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:04:14 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:14 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:04:17 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:17 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:04:20 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:20 AM | ERROR | Failed to retrieve nonce for wallet: 0x394898332f3cA250EF32AbbCEf528BCbA4998004 
+12/30/2026 | 1:04:20 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:04:20 AM | INFO | Start process for wallet 0x13c7fc6fFd8383E8870356C40AE46B936D4F7A54 
+12/30/2026 | 1:04:20 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:20 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:04:23 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:23 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:04:26 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:26 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:04:29 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:29 AM | ERROR | Failed to retrieve nonce for wallet: 0x13c7fc6fFd8383E8870356C40AE46B936D4F7A54 
+12/30/2026 | 1:04:29 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:04:29 AM | INFO | Start process for wallet 0xb16691f487a39Ec7239b7506885bf553Bc7Ce78e 
+12/30/2026 | 1:04:29 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:29 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:04:32 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:32 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:04:35 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:35 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:04:38 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:38 AM | ERROR | Failed to retrieve nonce for wallet: 0xb16691f487a39Ec7239b7506885bf553Bc7Ce78e 
+12/30/2026 | 1:04:38 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:04:38 AM | INFO | Start process for wallet 0x846516Cf0D081d1204AA2Cf7a55180da3dEd3839 
+12/30/2026 | 1:04:38 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:38 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:04:41 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:41 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:04:44 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:44 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:04:47 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:47 AM | ERROR | Failed to retrieve nonce for wallet: 0x846516Cf0D081d1204AA2Cf7a55180da3dEd3839 
+12/30/2026 | 1:04:47 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:04:47 AM | INFO | Start process for wallet 0xD22522e5AB993E3EaEC98d83b1131Ad5418E218C 
+12/30/2026 | 1:04:47 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:47 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:04:50 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:50 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:04:53 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:53 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:04:56 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:56 AM | ERROR | Failed to retrieve nonce for wallet: 0xD22522e5AB993E3EaEC98d83b1131Ad5418E218C 
+12/30/2026 | 1:04:56 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:04:56 AM | INFO | Start process for wallet 0x061408a3A8a11BFF9bE8aB02601ACdddd389E439 
+12/30/2026 | 1:04:56 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:56 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:04:59 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:04:59 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:05:02 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:02 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:05:05 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:05 AM | ERROR | Failed to retrieve nonce for wallet: 0x061408a3A8a11BFF9bE8aB02601ACdddd389E439 
+12/30/2026 | 1:05:05 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:05:05 AM | INFO | Start process for wallet 0xa46e0AB0310De849837840174a7452Bd159fe148 
+12/30/2026 | 1:05:05 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:05 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:05:08 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:08 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:05:11 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:11 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:05:14 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:14 AM | ERROR | Failed to retrieve nonce for wallet: 0xa46e0AB0310De849837840174a7452Bd159fe148 
+12/30/2026 | 1:05:14 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:05:14 AM | INFO | Start process for wallet 0x109EcCbBc3E04727F74CCFF611152203277777eD 
+12/30/2026 | 1:05:14 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:14 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:05:17 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:17 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:05:20 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:20 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:05:23 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:23 AM | ERROR | Failed to retrieve nonce for wallet: 0x109EcCbBc3E04727F74CCFF611152203277777eD 
+12/30/2026 | 1:05:23 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:05:23 AM | INFO | Start process for wallet 0x85EC28203bc7e2178204536c79C4521a4c885231 
+12/30/2026 | 1:05:23 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:23 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:05:26 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:26 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:05:29 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:29 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:05:32 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:32 AM | ERROR | Failed to retrieve nonce for wallet: 0x85EC28203bc7e2178204536c79C4521a4c885231 
+12/30/2026 | 1:05:32 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:05:32 AM | INFO | Start process for wallet 0xA49Be7Cc6f4A8c3148E5CCB21E3aF8A6358a34E1 
+12/30/2026 | 1:05:32 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:32 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:05:35 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:35 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:05:38 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:38 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:05:41 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:41 AM | ERROR | Failed to retrieve nonce for wallet: 0xA49Be7Cc6f4A8c3148E5CCB21E3aF8A6358a34E1 
+12/30/2026 | 1:05:41 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:05:41 AM | INFO | Start process for wallet 0x98fb16257FD87481Eb3Aed0121842907cDb40438 
+12/30/2026 | 1:05:41 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:41 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:05:44 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:44 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:05:47 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:47 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:05:50 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:50 AM | ERROR | Failed to retrieve nonce for wallet: 0x98fb16257FD87481Eb3Aed0121842907cDb40438 
+12/30/2026 | 1:05:50 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:05:50 AM | INFO | Start process for wallet 0xB40042665d9c17A380Fe58f568618787cA54E44b 
+12/30/2026 | 1:05:50 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:50 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:05:53 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:53 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:05:56 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:56 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:05:59 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:59 AM | ERROR | Failed to retrieve nonce for wallet: 0xB40042665d9c17A380Fe58f568618787cA54E44b 
+12/30/2026 | 1:05:59 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:05:59 AM | INFO | Start process for wallet 0x9163158550158040655f0736cF5B5Fe208b114e0 
+12/30/2026 | 1:05:59 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:05:59 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:06:02 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:02 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:06:05 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:05 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:06:08 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:08 AM | ERROR | Failed to retrieve nonce for wallet: 0x9163158550158040655f0736cF5B5Fe208b114e0 
+12/30/2026 | 1:06:08 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:06:08 AM | INFO | Start process for wallet 0x07867be50ED1A1Fd0a23D296e69883d0a0952D0c 
+12/30/2026 | 1:06:08 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:08 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:06:11 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:11 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:06:14 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:14 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:06:17 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:17 AM | ERROR | Failed to retrieve nonce for wallet: 0x07867be50ED1A1Fd0a23D296e69883d0a0952D0c 
+12/30/2026 | 1:06:17 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:06:17 AM | INFO | Start process for wallet 0xfD307FdB323EAf74a5af2176324d5616D1f76fF4 
+12/30/2026 | 1:06:17 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:17 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:06:20 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:20 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:06:23 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:23 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:06:26 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:26 AM | ERROR | Failed to retrieve nonce for wallet: 0xfD307FdB323EAf74a5af2176324d5616D1f76fF4 
+12/30/2026 | 1:06:26 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:06:26 AM | INFO | Start process for wallet 0x0f18140FC0E036698c127c20cDe7C05161EDedA0 
+12/30/2026 | 1:06:26 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:26 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:06:29 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:29 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:06:32 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:32 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:06:35 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:35 AM | ERROR | Failed to retrieve nonce for wallet: 0x0f18140FC0E036698c127c20cDe7C05161EDedA0 
+12/30/2026 | 1:06:35 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:06:35 AM | INFO | Start process for wallet 0xA4C94713F8B4D91ff76aEb625281F844bd5F758D 
+12/30/2026 | 1:06:35 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:35 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:06:38 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:38 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:06:41 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:41 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:06:44 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:44 AM | ERROR | Failed to retrieve nonce for wallet: 0xA4C94713F8B4D91ff76aEb625281F844bd5F758D 
+12/30/2026 | 1:06:44 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:06:44 AM | INFO | Start process for wallet 0xF33263E24497De51995BB047aE1e999FC67319c0 
+12/30/2026 | 1:06:45 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:45 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:06:48 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:48 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:06:51 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:51 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:06:54 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:54 AM | ERROR | Failed to retrieve nonce for wallet: 0xF33263E24497De51995BB047aE1e999FC67319c0 
+12/30/2026 | 1:06:54 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:06:54 AM | INFO | Start process for wallet 0x59a64290685e90706389f8e22399dF11d4F23819 
+12/30/2026 | 1:06:54 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:54 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:06:57 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:06:57 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:07:00 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:00 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:07:03 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:03 AM | ERROR | Failed to retrieve nonce for wallet: 0x59a64290685e90706389f8e22399dF11d4F23819 
+12/30/2026 | 1:07:03 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:07:03 AM | INFO | Start process for wallet 0xf3A614B5EBD9c50C145e8669c4DE9D59AeD6dD39 
+12/30/2026 | 1:07:03 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:03 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:07:06 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:06 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:07:09 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:09 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:07:12 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:12 AM | ERROR | Failed to retrieve nonce for wallet: 0xf3A614B5EBD9c50C145e8669c4DE9D59AeD6dD39 
+12/30/2026 | 1:07:12 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:07:12 AM | INFO | Start process for wallet 0x45bc34B164b41953b36DD7405B596ae80b6EaabC 
+12/30/2026 | 1:07:12 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:12 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:07:15 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:15 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:07:18 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:18 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:07:21 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:21 AM | ERROR | Failed to retrieve nonce for wallet: 0x45bc34B164b41953b36DD7405B596ae80b6EaabC 
+12/30/2026 | 1:07:21 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:07:21 AM | INFO | Start process for wallet 0xc8EE458A0E4e97E44F6cFF4d4244f0c430FD7f62 
+12/30/2026 | 1:07:21 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:21 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:07:24 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:24 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:07:27 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:27 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:07:30 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:30 AM | ERROR | Failed to retrieve nonce for wallet: 0xc8EE458A0E4e97E44F6cFF4d4244f0c430FD7f62 
+12/30/2026 | 1:07:30 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:07:30 AM | INFO | Start process for wallet 0x2B792eEfF90F15BeF0d8eE06CE71C3DBCabD696A 
+12/30/2026 | 1:07:30 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:30 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:07:33 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:33 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:07:36 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:36 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:07:39 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:39 AM | ERROR | Failed to retrieve nonce for wallet: 0x2B792eEfF90F15BeF0d8eE06CE71C3DBCabD696A 
+12/30/2026 | 1:07:39 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:07:39 AM | INFO | Start process for wallet 0xC9fD9A59E2Fe9D83a3d11258A552945CC679748d 
+12/30/2026 | 1:07:39 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:39 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:07:42 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:42 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:07:45 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:45 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:07:48 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:48 AM | ERROR | Failed to retrieve nonce for wallet: 0xC9fD9A59E2Fe9D83a3d11258A552945CC679748d 
+12/30/2026 | 1:07:48 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:07:48 AM | INFO | Start process for wallet 0x409148BD0709047c2c454d11B112cC70fe17E01E 
+12/30/2026 | 1:07:48 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:48 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:07:51 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:51 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:07:54 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:54 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:07:57 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:57 AM | ERROR | Failed to retrieve nonce for wallet: 0x409148BD0709047c2c454d11B112cC70fe17E01E 
+12/30/2026 | 1:07:57 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:07:57 AM | INFO | Start process for wallet 0x9265Ec11A255338eBDe7416303328b1Ac3D08d55 
+12/30/2026 | 1:07:57 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:07:57 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:08:00 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:00 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:08:03 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:03 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:08:06 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:06 AM | ERROR | Failed to retrieve nonce for wallet: 0x9265Ec11A255338eBDe7416303328b1Ac3D08d55 
+12/30/2026 | 1:08:06 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:08:06 AM | INFO | Start process for wallet 0x70727Ee60c8f2Ba0608E008061D094696D723fD5 
+12/30/2026 | 1:08:06 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:06 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:08:09 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:09 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:08:12 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:12 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:08:15 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:15 AM | ERROR | Failed to retrieve nonce for wallet: 0x70727Ee60c8f2Ba0608E008061D094696D723fD5 
+12/30/2026 | 1:08:15 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:08:15 AM | INFO | Start process for wallet 0x27e102D33145118394bA8BA0123fD169919B30Db 
+12/30/2026 | 1:08:15 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:15 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:08:18 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:18 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:08:21 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:21 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:08:24 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:24 AM | ERROR | Failed to retrieve nonce for wallet: 0x27e102D33145118394bA8BA0123fD169919B30Db 
+12/30/2026 | 1:08:24 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:08:24 AM | INFO | Start process for wallet 0x0C52ae7bEAE1773F598F51759AB0F01eD6C6BBd2 
+12/30/2026 | 1:08:24 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:24 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:08:27 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:27 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:08:30 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:30 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:08:33 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:33 AM | ERROR | Failed to retrieve nonce for wallet: 0x0C52ae7bEAE1773F598F51759AB0F01eD6C6BBd2 
+12/30/2026 | 1:08:33 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:08:33 AM | INFO | Start process for wallet 0x6986Eaa8D1c7e7B406C71587BDef1898C864AeE3 
+12/30/2026 | 1:08:33 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:33 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:08:36 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:36 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:08:39 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:39 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:08:42 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:42 AM | ERROR | Failed to retrieve nonce for wallet: 0x6986Eaa8D1c7e7B406C71587BDef1898C864AeE3 
+12/30/2026 | 1:08:42 AM | WARN |   === Sever is down bot might be slow - Just be patient ===
+12/30/2026 | 1:08:42 AM | INFO | Start process for wallet 0x6986Eaa8D1c7e7B406C71587BDef1898C864AeE3 
+12/30/2026 | 1:08:42 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:42 AM | WARN | Retrying... (2 attempts left) 
+12/30/2026 | 1:08:45 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:45 AM | WARN | Retrying... (1 attempts left) 
+12/30/2026 | 1:08:48 AM | ERROR | Failed to get nonce: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:48 AM | WARN | Retrying... (0 attempts left) 
+12/30/2026 | 1:08:51 AM | ERROR | Failed to get nonce after retries: getaddrinfo ENOTFOUND lightmining-api.taker.xyz
+12/30/2026 | 1:08:51 AM | ERROR | Failed to retrieve nonce for wallet: 0x6986Eaa8D1c7e7B406C71587BDef1898C864AeE3 
